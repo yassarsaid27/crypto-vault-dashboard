@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - CryptoVault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard">
+
+  <!-- ================= sidebar ================= -->
+  <aside class="sidebar">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">CV</span>
+      <span class="logo-text">CryptoVault</span>
+    </a>
+
+    <div class="nav-group">
+      <p class="nav-title">Main Menu</p>
+      <nav class="nav">
+        <a class="is-active" href="index.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>
+          </svg>
+          Dashboard
+        </a>
+        <a href="#">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M3 17l5-6 4 4 4-5 5 6"/><path d="M3 7v14h18"/>
+          </svg>
+          Markets
+        </a>
+        <a href="#">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18"/>
+          </svg>
+          Wallet
+        </a>
+      </nav>
+    </div>
+
+    <div class="nav-group">
+      <p class="nav-title">Account</p>
+      <nav class="nav">
+        <a href="settings.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="3.2"/>
+            <path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/>
+          </svg>
+          Settings
+        </a>
+      </nav>
+    </div>
+
+    <div class="sidebar-foot">
+      <label class="theme-toggle" for="theme-switch">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/>
+        </svg>
+        <span>Light Mode</span>
+        <input type="checkbox" id="theme-switch">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <a class="logout" href="signin.html">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 16l-4-4 4-4"/><path d="M6 12h10"/>
+        </svg>
+        <span>Logout</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ================= main ================= -->
+  <main class="content">
+
+    <header class="topbar">
+      <div>
+        <h1>Dashboard</h1>
+        <p class="sub">Welcome back! Here's your portfolio overview.</p>
+      </div>
+
+      <div class="topbar-tools">
+        <form class="search" role="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+          </svg>
+          <input type="search" placeholder="Search..." aria-label="Search">
+        </form>
+
+        <button class="icon-btn" type="button" aria-label="Notifications">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M18 15V10a6 6 0 1 0-12 0v5l-2 3h16l-2-3z"/><path d="M10 21h4"/>
+          </svg>
+          <span class="badge">3</span>
+        </button>
+
+        <div class="user">
+          <span class="avatar">AM</span>
+          <div>
+            <strong>Alex Morgan</strong>
+            <span>Pro Trader</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="grid" aria-label="Portfolio overview">
+
+      <!-- portfolio line chart -->
+      <article class="card card--portfolio">
+        <div class="card-head">
+          <h2>Portfolio<br>Overview</h2>
+          <div class="segmented">
+            <button class="is-active" type="button">1D</button>
+            <button type="button">1W</button>
+            <button type="button">1M</button>
+            <button type="button">1Y</button>
+          </div>
+        </div>
+
+        <svg class="chart" viewBox="0 0 420 170" preserveAspectRatio="none" role="img" aria-label="Portfolio value over the last week">
+          <defs>
+            <linearGradient id="lineFill" x1="0" y1="0" x2="0" y2="1">
+              <stop class="grad-start" offset="0%"/>
+              <stop class="grad-end" offset="100%"/>
+            </linearGradient>
+          </defs>
+          <path class="chart-fill" d="M0 128 L70 108 L140 118 L210 92 L280 98 L350 62 L420 40 L420 170 L0 170 Z"/>
+          <polyline class="chart-line" points="0,128 70,108 140,118 210,92 280,98 350,62 420,40"/>
+        </svg>
+
+        <div class="axis">
+          <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+        </div>
+      </article>
+
+      <!-- asset performance bars -->
+      <article class="card card--performance">
+        <div class="card-head">
+          <h2>Asset<br>Performance</h2>
+          <div class="segmented">
+            <button class="is-active" type="button">Week</button>
+            <button type="button">Month</button>
+            <button type="button">Year</button>
+          </div>
+        </div>
+
+        <div class="bars" role="img" aria-label="Weekly performance bars">
+          <div class="bar" style="--h: 62%"><span>+9.5%</span></div>
+          <div class="bar" style="--h: 48%"><span>+8.3%</span></div>
+          <div class="bar is-accent" style="--h: 24%"><span>+4.3%</span></div>
+          <div class="bar" style="--h: 88%"><span>+12.4%</span></div>
+          <div class="bar is-accent" style="--h: 44%"><span>+7.8%</span></div>
+          <div class="bar is-down" style="--h: 36%"><span>-3.1%</span></div>
+          <div class="bar is-down" style="--h: 28%"><span>-4.2%</span></div>
+        </div>
+      </article>
+
+      <!-- stat cards -->
+      <div class="stats">
+        <article class="stat stat--accent">
+          <div class="stat-top">
+            <span class="stat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 3v18"/><path d="M16.5 7.5c0-1.7-2-2.5-4.5-2.5S7.5 5.8 7.5 8s2 2.6 4.5 3 4.5 1 4.5 3-2 2.5-4.5 2.5-4.5-.8-4.5-2.5"/>
+              </svg>
+            </span>
+            <div>
+              <p class="stat-label">Total Balance</p>
+              <p class="stat-value">$84,254.32</p>
+            </div>
+          </div>
+          <p class="stat-note">+12.5% this month</p>
+        </article>
+
+        <article class="stat">
+          <div class="stat-top">
+            <span class="stat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 16l5-5 3.5 3.5L20 7"/><path d="M15 7h5v5"/>
+              </svg>
+            </span>
+            <div>
+              <p class="stat-label">Total Profit</p>
+              <p class="stat-value">$12,847.00</p>
+            </div>
+          </div>
+          <p class="stat-note up">+8.2% vs last week</p>
+        </article>
+
+        <article class="stat">
+          <div class="stat-top">
+            <span class="stat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>
+              </svg>
+            </span>
+            <div>
+              <p class="stat-label">Pending Orders</p>
+              <p class="stat-value">7</p>
+            </div>
+          </div>
+          <p class="stat-note">3 buy, 4 sell</p>
+        </article>
+
+        <article class="stat">
+          <div class="stat-top">
+            <span class="stat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 3l8 4v5c0 5-3.4 7.7-8 9-4.6-1.3-8-4-8-9V7l8-4z"/>
+              </svg>
+            </span>
+            <div>
+              <p class="stat-label">Active Assets</p>
+              <p class="stat-value">12</p>
+            </div>
+          </div>
+          <p class="stat-note">Across 4 wallets</p>
+        </article>
+      </div>
+
+      <!-- BTC -->
+      <article class="card card--btc">
+        <div class="pair-head">
+          <h2>BTC/USD</h2>
+          <span class="pair-price">$43,256.00</span>
+          <span class="pill">+2.34%</span>
+        </div>
+        <div class="candles" role="img" aria-label="Bitcoin price candles">
+          <span class="candle" style="--body:34px; --wick:18px"></span>
+          <span class="candle is-down" style="--body:22px; --wick:12px"></span>
+          <span class="candle" style="--body:44px; --wick:20px"></span>
+          <span class="candle is-down" style="--body:28px; --wick:16px"></span>
+          <span class="candle" style="--body:52px; --wick:22px"></span>
+          <span class="candle" style="--body:30px; --wick:14px"></span>
+          <span class="candle is-down" style="--body:38px; --wick:18px"></span>
+          <span class="candle" style="--body:26px; --wick:12px"></span>
+          <span class="candle" style="--body:48px; --wick:20px"></span>
+          <span class="candle is-down" style="--body:34px; --wick:16px"></span>
+          <span class="candle" style="--body:58px; --wick:24px"></span>
+          <span class="candle" style="--body:40px; --wick:18px"></span>
+        </div>
+      </article>
+
+      <!-- ETH -->
+      <article class="card card--eth">
+        <div class="pair-head">
+          <h2>ETH/USD</h2>
+          <span class="pair-price">$2,284.50</span>
+          <span class="pill">+1.87%</span>
+        </div>
+        <div class="candles" role="img" aria-label="Ethereum price candles">
+          <span class="candle" style="--body:26px; --wick:14px"></span>
+          <span class="candle" style="--body:40px; --wick:18px"></span>
+          <span class="candle is-down" style="--body:24px; --wick:12px"></span>
+          <span class="candle" style="--body:36px; --wick:16px"></span>
+          <span class="candle is-down" style="--body:30px; --wick:14px"></span>
+          <span class="candle" style="--body:46px; --wick:20px"></span>
+          <span class="candle" style="--body:32px; --wick:14px"></span>
+          <span class="candle is-down" style="--body:22px; --wick:10px"></span>
+          <span class="candle" style="--body:42px; --wick:18px"></span>
+          <span class="candle" style="--body:34px; --wick:16px"></span>
+          <span class="candle is-down" style="--body:28px; --wick:12px"></span>
+          <span class="candle" style="--body:50px; --wick:20px"></span>
+        </div>
+      </article>
+
+      <!-- asset allocation -->
+      <article class="card card--allocation">
+        <h2>Asset Allocation</h2>
+        <div class="donut-wrap">
+          <div class="donut" role="img" aria-label="Asset allocation: BTC 40%, ETH 25%, USDT 20%, Other 15%"></div>
+          <ul class="legend">
+            <li><span class="dot dot--a"></span> BTC <b>40%</b></li>
+            <li><span class="dot dot--b"></span> ETH <b>25%</b></li>
+            <li><span class="dot dot--c"></span> USDT <b>20%</b></li>
+            <li><span class="dot dot--d"></span> Other <b>15%</b></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- portfolio health -->
+      <article class="card card--health">
+        <h2>Portfolio Health</h2>
+        <div class="gauge" style="--deg: 153deg" role="img" aria-label="Portfolio health 85 percent, excellent"></div>
+        <p class="gauge-value">85%</p>
+        <p class="gauge-label">Excellent</p>
+      </article>
+
+      <!-- risk level -->
+      <article class="card card--risk">
+        <h2>Risk Level</h2>
+        <div class="gauge" style="--deg: 63deg" role="img" aria-label="Risk level 35 percent, moderate"></div>
+        <p class="gauge-value">35%</p>
+        <p class="gauge-label">Moderate</p>
+      </article>
+
+      <!-- recent transactions -->
+      <article class="card card--tx">
+        <div class="card-head">
+          <h2>Recent Transactions</h2>
+          <a class="pill" href="#">View All</a>
+        </div>
+        <ul>
+          <li class="row">
+            <span class="row-icon">B</span>
+            <div class="row-main">
+              <p class="row-title">Buy BTC</p>
+              <p class="row-sub">Today, 2:45 PM</p>
+            </div>
+            <div class="row-end"><strong class="up">+0.0234 BTC</strong></div>
+          </li>
+          <li class="row">
+            <span class="row-icon is-down">E</span>
+            <div class="row-main">
+              <p class="row-title">Sell ETH</p>
+              <p class="row-sub">Today, 11:20 AM</p>
+            </div>
+            <div class="row-end"><strong class="down">-0.806 ETH</strong></div>
+          </li>
+          <li class="row">
+            <span class="row-icon is-neutral">T</span>
+            <div class="row-main">
+              <p class="row-title">Transfer USDT</p>
+              <p class="row-sub">Yesterday</p>
+            </div>
+            <div class="row-end"><strong>500 USDT</strong></div>
+          </li>
+          <li class="row">
+            <span class="row-icon">S</span>
+            <div class="row-main">
+              <p class="row-title">Buy SOL</p>
+              <p class="row-sub">Dec 28, 2025</p>
+            </div>
+            <div class="row-end"><strong class="up">+15.5 SOL</strong></div>
+          </li>
+        </ul>
+      </article>
+
+      <!-- top movers -->
+      <article class="card card--movers">
+        <div class="card-head">
+          <h2>Top Movers</h2>
+          <div class="segmented">
+            <button class="is-active" type="button">Gainers</button>
+            <button type="button">Losers</button>
+          </div>
+        </div>
+        <ul>
+          <li class="row">
+            <span class="rank">1</span>
+            <span class="coin coin--sol">S</span>
+            <div class="row-main">
+              <p class="row-title">Solana</p>
+              <p class="row-sub">SOL</p>
+            </div>
+            <div class="row-end"><strong>$98.42</strong><span class="up">+12.4%</span></div>
+          </li>
+          <li class="row">
+            <span class="rank">2</span>
+            <span class="coin coin--doge">D</span>
+            <div class="row-main">
+              <p class="row-title">Dogecoin</p>
+              <p class="row-sub">DOGE</p>
+            </div>
+            <div class="row-end"><strong>$0.082</strong><span class="up">+8.5%</span></div>
+          </li>
+          <li class="row">
+            <span class="rank">3</span>
+            <span class="coin coin--btc">B</span>
+            <div class="row-main">
+              <p class="row-title">Bitcoin</p>
+              <p class="row-sub">BTC</p>
+            </div>
+            <div class="row-end"><strong>$43,256</strong><span class="up">+8.2%</span></div>
+          </li>
+          <li class="row">
+            <span class="rank">4</span>
+            <span class="coin coin--eth">E</span>
+            <div class="row-main">
+              <p class="row-title">Ethereum</p>
+              <p class="row-sub">ETH</p>
+            </div>
+            <div class="row-end"><strong>$2,284</strong><span class="up">+6.5%</span></div>
+          </li>
+          <li class="row">
+            <span class="rank">5</span>
+            <span class="coin coin--ada">A</span>
+            <div class="row-main">
+              <p class="row-title">Cardano</p>
+              <p class="row-sub">ADA</p>
+            </div>
+            <div class="row-end"><strong>$0.52</strong><span class="up">+5.1%</span></div>
+          </li>
+        </ul>
+      </article>
+
+      <!-- watchlist -->
+      <article class="card card--watch">
+        <div class="card-head">
+          <h2>Watchlist</h2>
+          <button class="pill" type="button">+ Add</button>
+        </div>
+        <ul>
+          <li class="row">
+            <span class="coin coin--btc">B</span>
+            <div class="row-main">
+              <p class="row-title">Bitcoin</p>
+              <p class="row-sub">BTC</p>
+            </div>
+            <div class="row-end"><strong>$43,256</strong><span class="up">+2.34%</span></div>
+            <svg class="spark" viewBox="0 0 62 26" aria-hidden="true"><polyline class="spark-line" points="0,20 12,14 24,17 36,9 48,12 62,5"/></svg>
+          </li>
+          <li class="row">
+            <span class="coin coin--eth">E</span>
+            <div class="row-main">
+              <p class="row-title">Ethereum</p>
+              <p class="row-sub">ETH</p>
+            </div>
+            <div class="row-end"><strong>$2,284</strong><span class="up">+1.87%</span></div>
+            <svg class="spark" viewBox="0 0 62 26" aria-hidden="true"><polyline class="spark-line" points="0,22 12,16 24,18 36,12 48,14 62,8"/></svg>
+          </li>
+          <li class="row">
+            <span class="coin coin--xrp">X</span>
+            <div class="row-main">
+              <p class="row-title">XRP</p>
+              <p class="row-sub">XRP</p>
+            </div>
+            <div class="row-end"><strong>$0.62</strong><span class="down">-2.34%</span></div>
+            <svg class="spark" viewBox="0 0 62 26" aria-hidden="true"><polyline class="spark-line is-down" points="0,6 12,12 24,10 36,16 48,14 62,20"/></svg>
+          </li>
+          <li class="row">
+            <span class="coin coin--doge">D</span>
+            <div class="row-main">
+              <p class="row-title">Dogecoin</p>
+              <p class="row-sub">DOGE</p>
+            </div>
+            <div class="row-end"><strong>$0.082</strong><span class="down">-0.87%</span></div>
+            <svg class="spark" viewBox="0 0 62 26" aria-hidden="true"><polyline class="spark-line is-down" points="0,8 12,14 24,11 36,17 48,15 62,21"/></svg>
+          </li>
+          <li class="row">
+            <span class="coin coin--dot">P</span>
+            <div class="row-main">
+              <p class="row-title">Polkadot</p>
+              <p class="row-sub">DOT</p>
+            </div>
+            <div class="row-end"><strong>$7.45</strong><span class="up">+3.21%</span></div>
+            <svg class="spark" viewBox="0 0 62 26" aria-hidden="true"><polyline class="spark-line" points="0,18 12,12 24,15 36,10 48,12 62,6"/></svg>
+          </li>
+        </ul>
+      </article>
+
+    </section>
+
+    <footer class="foot">
+      <p>Copyright &copy; 2026 CryptoVault. Built as a front-end layout exercise.</p>
+    </footer>
+  </main>
+</div>
+</body>
+</html>
