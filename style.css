@@ -234,5 +234,9 @@ body {
 @media (max-width: 600px) {
   .grid, .form-grid { grid-template-columns: 1fr; }
   .content { padding: 14px; }
+  .sidebar { padding: 12px; gap: 12px; }
   .menu { overflow-x: auto; }
+  .sidebar-bottom { width: 100%; margin: 0; justify-content: space-between; }
+  .topbar-right { width: 100%; flex-wrap: wrap; }
+  .search { flex: 1; min-width: 0; }
 }
