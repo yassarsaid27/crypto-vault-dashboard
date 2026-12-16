@@ -10,9 +10,9 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="dashboard">
+<input type="checkbox" id="theme-switch">
 
-  <!-- ================= sidebar ================= -->
+<div class="dashboard">
   <aside class="sidebar">
     <a class="logo" href="index.html">
       <span class="logo-mark">CV</span>
@@ -63,8 +63,7 @@
           <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/>
         </svg>
         <span>Light Mode</span>
-        <input type="checkbox" id="theme-switch">
-        <span class="switch" aria-hidden="true"></span>
+        <span class="switch"></span>
       </label>
 
       <a class="logout" href="signin.html">
@@ -75,8 +74,6 @@
       </a>
     </div>
   </aside>
-
-  <!-- ================= main ================= -->
   <main class="content">
 
     <header class="topbar">
@@ -110,7 +107,6 @@
       </div>
     </header>
 
-    <!-- settings tabs -->
     <nav class="tabs" aria-label="Settings sections">
       <a class="is-active" href="#profile">Profile</a>
       <a href="#security">Security</a>
@@ -119,7 +115,6 @@
       <a href="#connected">Connected</a>
     </nav>
 
-    <!-- profile -->
     <section class="panel" id="profile">
       <div class="profile-head">
         <span class="avatar">AM</span>
@@ -159,7 +154,6 @@
       </div>
     </section>
 
-    <!-- preferences: the four dropdowns, the compact view toggle, save and reset -->
     <section class="panel" id="preferences">
       <div class="panel-head">
         <h2>Preferences</h2>
@@ -227,7 +221,6 @@
       </div>
     </section>
 
-    <!-- notifications -->
     <section class="panel" id="notifications">
       <div class="panel-head">
         <h2>Notification Preferences</h2>
@@ -267,7 +260,6 @@
       </div>
     </section>
 
-    <!-- security -->
     <section class="panel" id="security">
       <div class="panel-head">
         <h2>Security Settings</h2>
@@ -299,7 +291,6 @@
       </div>
     </section>
 
-    <!-- connected -->
     <section class="panel" id="connected">
       <div class="panel-head">
         <h2>Connected Accounts</h2>
@@ -331,7 +322,6 @@
       </div>
     </section>
 
-    <!-- danger zone -->
     <section class="panel">
       <div class="panel-head">
         <h2>Danger Zone</h2>
